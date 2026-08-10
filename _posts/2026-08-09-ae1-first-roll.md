@@ -7,49 +7,39 @@ summary: Ten frames from the first roll of film I've shot on the Canon AE-1 my m
 intro: I said I'd post what came out of it. Here's the first roll.
 ---
 
-No real plan going in, just wanted to see what the meter and my eye could still do together after all these years. Here's what came back from the lab.
+Everything came out great! I mean I'm a bit rusty with a meter and manual focus, but overall I'm very happy with the results of my first roll. I wasn't sure whether the camera would even work, so I didn't spend much time on compositions or thinking too much about subjects. Have a look!
 
 <div class="film-grid">
-  <figure>
-    <img src="/images/film/000067350013.jpg" alt="Portrait in a sunroom, backyard light behind">
-    <span class="frame-number">13</span>
-  </figure>
-  <figure>
-    <img src="/images/film/000067350018.jpg" alt="Portrait in a sunroom, backyard light behind">
-    <span class="frame-number">18</span>
-  </figure>
-  <figure>
-    <img src="/images/film/000067350026.jpg" alt="Plumeria blossoms">
-    <span class="frame-number">26</span>
-  </figure>
-  <figure>
-    <img src="/images/film/000067350027.jpg" alt="Orange flowers with a pool blurred behind">
-    <span class="frame-number">27</span>
-  </figure>
-  <figure>
+  <figure class="full-width">
     <img src="/images/film/000067350029.jpg" alt="BMW 2002 front grille and headlight">
-    <span class="frame-number">29</span>
   </figure>
   <figure>
     <img src="/images/film/000067350030.jpg" alt="BMW 2002 badge detail">
-    <span class="frame-number">30</span>
+  </figure>
+  <figure>
+    <img src="/images/film/000067350013.jpg" alt="Portrait in a sunroom, backyard light behind">
+  </figure>
+  <figure>
+    <img src="/images/film/000067350018.jpg" alt="Portrait in a sunroom, backyard light behind">
+  </figure>
+  <figure>
+    <img src="/images/film/000067350026.jpg" alt="Plumeria blossoms">
+  </figure>
+  <figure>
+    <img src="/images/film/000067350027.jpg" alt="Orange flowers with a pool blurred behind">
+  </figure>
+  <figure>
+    <img src="/images/film/000067350036.jpg" alt="Early morning sun over the pool">
   </figure>
   <figure class="feature">
-    <img src="/images/film/000067350033.jpg" alt="Barton Springs at sunset, a swimmer and the Austin skyline">
-    <span class="frame-number">33</span>
+    <img src="/images/film/000067350033.jpg" alt="Barton Springs in early morning light, a swimmer and the Austin skyline">
   </figure>
-  <figure>
-    <img src="/images/film/000067350032.jpg" alt="Barton Springs at sunset, skyline in the distance">
-    <span class="frame-number">32</span>
+  <figure class="portrait">
+    <img src="/images/film/000067350032.jpg" alt="Barton Springs in early morning light, skyline in the distance">
   </figure>
-  <figure>
-    <img src="/images/film/000067350036.jpg" alt="Sun setting over the pool">
-    <span class="frame-number">36</span>
-  </figure>
-  <figure>
-    <img src="/images/film/000067350037.jpg" alt="Dusk at the pool, skyline fading into the trees">
-    <span class="frame-number">37</span>
+  <figure class="portrait">
+    <img src="/images/film/000067350037.jpg" alt="Early morning at the pool, skyline fading into the trees">
   </figure>
 </div>
 
-Not every frame landed. A few are soft, a couple are underexposed. But that's kind of the point of shooting a first roll through an old body, you're testing the camera and yourself at the same time. Next roll I'll actually meter on purpose.
+We did a morning dip down at Barton Springs and I shot a bit in the backyard. Looking forward to sharing more in the future!
