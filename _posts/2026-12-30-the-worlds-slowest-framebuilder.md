@@ -7,6 +7,11 @@ summary: "I started building this bike years ago. A cycling trip to Italy helped
 intro: "Slow and steady may win the race, but what about just slow?"
 ---
 
+<figure class="post-image">
+  <img src="/images/posts/2026-12/dsc02967.jpg" alt="Steel bicycle frame held in a vise">
+  <figcaption>The frame</figcaption>
+</figure>
+
 I suppose this bike started way back in 2013 when I designed some t-shirts for [Chris King](https://chrisking.com) and they agreed to pay me in bike parts. I had lusted after their hubs and have never been able to afford my own, and so I asked for a gold pair of R-45 disc hubs. I knew that I wanted to put together a disc brake road bike of some sort, but I also knew that the plan to build that bike would be off in the future.
 
 At that moment I was leaving my life in Portland, Oregon to pursue an Industrial Design degree at Savannah College of Art and Design in Savannah, Georgia. Earning that degree was my focus, not building bicycles. I did meet another framebuilder while at SCAD. Ken was working on his ID degree and had a small shop space where he built bicycles for himself and a few select friends. He had some equipment, a lathe and a mill as well as the rest of the tools needed for building frames. He was using an extruded aluminum fixture. I remember asking him if I could come by to just sweep up chips so that I could feel that missing feeling of being in a shop again. 
